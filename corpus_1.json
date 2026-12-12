@@ -1,0 +1,1539 @@
+{
+  "meta": {
+    "election": "Présidentielle France 2027",
+    "corpus_id": 1,
+    "version": "2.1.0-corpus-1",
+    "derniere_maj": "2026-12-12",
+    "quota_marottes_par_parti_test": 1
+  },
+  "categories": [
+    {
+      "id": "pouvoir_achat",
+      "label": "Pouvoir d'achat, salaires et fiscalité"
+    },
+    {
+      "id": "retraites",
+      "label": "Retraites et protection sociale"
+    },
+    {
+      "id": "finances_publiques",
+      "label": "Finances publiques et dette"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration et intégration"
+    },
+    {
+      "id": "securite_justice",
+      "label": "Sécurité et justice"
+    },
+    {
+      "id": "energie_ecologie_logement",
+      "label": "Énergie, écologie et logement"
+    },
+    {
+      "id": "sante_education",
+      "label": "Santé et éducation"
+    },
+    {
+      "id": "europe_international",
+      "label": "Europe, défense et international"
+    },
+    {
+      "id": "institutions",
+      "label": "Institutions et démocratie"
+    }
+  ],
+  "partis": [
+    {
+      "id": "dlf",
+      "nom": "Debout la France",
+      "sigle": "DLF",
+      "programme_url": "https://www.debout-la-france.fr/notre-projet/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "hor",
+      "nom": "Horizons",
+      "sigle": "HOR",
+      "programme_url": "https://horizonsleparti.fr/le-manifeste/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "lfi",
+      "nom": "La France insoumise",
+      "sigle": "LFI",
+      "programme_url": "https://programme.lafranceinsoumise.fr/",
+      "statut_programme": "COMPLET"
+    },
+    {
+      "id": "eelv",
+      "nom": "Les Écologistes",
+      "sigle": "EELV",
+      "programme_url": "https://projet.lesecologistes.fr/",
+      "statut_programme": "COMPLET"
+    },
+    {
+      "id": "lr",
+      "nom": "Les Républicains",
+      "sigle": "LR",
+      "programme_url": "https://republicains.fr/nos-propositions/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "modem",
+      "nom": "Mouvement démocrate",
+      "sigle": "MoDem",
+      "programme_url": "https://www.mouvementdemocrate.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "pcf",
+      "nom": "Parti communiste français",
+      "sigle": "PCF",
+      "programme_url": "https://www.pcf.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "ps",
+      "nom": "Parti socialiste",
+      "sigle": "PS",
+      "programme_url": "https://www.parti-socialiste.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "pp",
+      "nom": "Place publique",
+      "sigle": "PP",
+      "programme_url": "https://place-publique.eu/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "rn",
+      "nom": "Rassemblement national",
+      "sigle": "RN",
+      "programme_url": "https://rassemblementnational.fr/",
+      "statut_programme": "EN_ATTENTE"
+    },
+    {
+      "id": "rec",
+      "nom": "Reconquête",
+      "sigle": "REC",
+      "programme_url": "https://www.parti-reconquete.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "re",
+      "nom": "Renaissance",
+      "sigle": "RE",
+      "programme_url": "https://parti-renaissance.fr/",
+      "statut_programme": "PARTIEL"
+    }
+  ],
+  "questions": [
+    {
+      "id": "c1_q1",
+      "categorie_id": "pouvoir_achat",
+      "type_filtre": "MAROTTE",
+      "enonce": "Sortir du marché européen de l'électricité pour fixer un tarif réglementé national.",
+      "reference_statu_quo": "Loi actuelle : marché européen intégré de l'électricité.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Tarif garanti à 11 c€/kWh et monopole d'EDF.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien dans le marché européen.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Prix encadrés de l'énergie et rupture avec le marché européen.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Intégration européenne de la transition énergétique.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Subsidiarité sans sortie du marché européen.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Souveraineté énergétique à l'échelle européenne.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Maîtrise publique nationale de l'énergie.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Réforme du marché européen sans sortie unilatérale.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Souveraineté énergétique européenne.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Sortie des règles européennes de fixation du prix de l'électricité.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Sortie du mécanisme européen d'indexation sur le gaz.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien du marché européen réformé.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q2",
+      "categorie_id": "pouvoir_achat",
+      "type_filtre": "MAROTTE",
+      "enonce": "Réduire fortement les aides publiques aux entreprises en échange d'une baisse équivalente de leurs impôts.",
+      "reference_statu_quo": "Loi actuelle : haut niveau d'aides publiques et de prélèvements.",
+      "positions": {
+        "dlf": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Ciblage des aides sur les filières stratégiques françaises.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Accord fiscal réduisant de 50 Md€ les aides et les prélèvements.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Conditionnement strict des aides et hausse de la fiscalité sur le capital.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Conditionnalité écologique des aides publiques.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Baisse massive des prélèvements obligatoires.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Simplification fiscale et soutien à la production.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Contrôle public des aides sans baisse d'impôts pour les grands groupes.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Conditionnalité sociale et écologique des aides.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Ciblage des aides sur la transition industrielle.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Baisse des impôts de production ciblée sur les PME.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Baisse massive des charges et simplification fiscale.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Baisse ciblée des impôts de production sans coupe globale de 50 Md€.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q3",
+      "categorie_id": "institutions",
+      "type_filtre": "MAROTTE",
+      "enonce": "Convoquer une Assemblée constituante pour passer à une 6e République.",
+      "reference_statu_quo": "Loi actuelle : Constitution de la Ve République (1958).",
+      "positions": {
+        "dlf": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Réforme de la Ve République par le RIC.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Attachement affirmé aux institutions de la Ve République.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Abolir la monarchie présidentielle et fonder la 6e République.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Changer de Constitution pour une République plus démocratique.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Stabilité de la Ve République.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Proportionnelle et rénovation sans 6e République.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "6e République parlementaire et abrogation du 49.3.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Réforme institutionnelle sans Assemblée constituante.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Régénération démocratique dans le cadre républicain.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Attachement à la Ve République.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Attachement à la Ve République.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Réformes ciblées sans changement de République.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q4",
+      "categorie_id": "energie_ecologie_logement",
+      "type_filtre": "MAROTTE",
+      "enonce": "Sortir progressivement du nucléaire pour atteindre 100 % d'énergies renouvelables.",
+      "reference_statu_quo": "Loi actuelle : relance du nucléaire (EPR2).",
+      "positions": {
+        "dlf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien du nucléaire comme pilier énergétique.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Souveraineté énergétique nucléaire.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Bifurcation vers le 100 % renouvelable.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Fermeture progressive des centrales et développement des renouvelables.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prolongation du parc nucléaire et nouveaux EPR2.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Couplage nucléaire et renouvelables.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défense de la filière nucléaire publique.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Mix énergétique prudent sans sortie immédiate.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Mix nucléaire et renouvelables.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Relance massive du nucléaire.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Priorité absolue au nucléaire.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Relance du programme nucléaire EPR2.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q5",
+      "categorie_id": "retraites",
+      "type_filtre": "MAROTTE",
+      "enonce": "Plafonner le cumul des aides sociales en pourcentage du SMIC net.",
+      "reference_statu_quo": "Loi actuelle : pas de plafond global unique indexé sur le SMIC.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Conditionnement strict des aides sociales.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Allocation unique toujours inférieure au revenu du travail.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Revalorisation des minima sociaux.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Lutte contre la pauvreté sans plafonnement.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Compte social unique plafonné à 70 % du SMIC net.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Lutte contre la fraude sans plafond rigide.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Renforcement des droits sociaux.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défense des minima sociaux.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Protection face aux difficultés de la vie.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Privilégie la priorité nationale sur les aides.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Réduction des dépenses d'assistance.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Solidarité à la source sans plafond à 70 %.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q6",
+      "categorie_id": "institutions",
+      "type_filtre": "MAROTTE",
+      "enonce": "Élire les députés à la représentation proportionnelle.",
+      "reference_statu_quo": "Loi actuelle : scrutin majoritaire à deux tours.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Introduction de la proportionnelle.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Stabilité des majorités de gouvernement.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Représentativité intégrale.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Pluralisme parlementaire.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien du scrutin majoritaire.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Instaurer une culture du compromis au Parlement.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Proportionnelle de liste à deux tours.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Dose de proportionnelle.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Dose de proportionnelle.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Proportionnelle intégrale.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Représentation de tous les courants.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Ouvert au débat sans engagement ferme.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q7",
+      "categorie_id": "finances_publiques",
+      "type_filtre": "MAROTTE",
+      "enonce": "Désobéir à la règle européenne limitant le déficit public à 3 % du PIB.",
+      "reference_statu_quo": "Loi actuelle : trajectoire de retour sous les 3 % du PIB.",
+      "positions": {
+        "dlf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Assainissement des finances publiques.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Rétablir l'ordre dans les comptes de la Nation.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Planification écologique et rupture avec l'austérité.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Cadre budgétaire sur 10 ans sans dogme des 3 %.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Réduction franche de la dépense publique.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Objectif explicite de 3 % en 2029.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Financer la Sécurité sociale et les services publics.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Assouplissement des règles européennes sans rupture unilatérale.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Crédibilité budgétaire et investissement européen.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Souveraineté budgétaire tout en maîtrisant la dette.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Réduction drastique de la dépense publique.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Retour sous les 3 % du PIB.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q8",
+      "categorie_id": "pouvoir_achat",
+      "type_filtre": "MAROTTE",
+      "enonce": "Instaurer une taxe plancher sur les très hauts patrimoines (type taxe Zucman).",
+      "reference_statu_quo": "Loi actuelle : IFI limité à l'immobilier, pas d'impôt plancher sur la fortune totale.",
+      "positions": {
+        "dlf": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Cible plutôt la fraude et les géants du numérique.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refus d'alourdir la fiscalité du capital.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Rétablissement d'un ISF renforcé et climatique.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "ISF climatique pour financer la transition.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Protection du capital productif.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Stabilité fiscale pour l'investissement.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Taxation accrue du capital et des grandes fortunes.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Justice fiscale et contribution des ultra-riches.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Contribution exceptionnelle sur les très hauts patrimoines.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Impôt sur la fortune financière excluant l'outil productif.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Baisse globale de la fiscalité.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Préservation de l'attractivité économique.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q9",
+      "categorie_id": "europe_international",
+      "type_filtre": "MAROTTE",
+      "enonce": "Créer un emprunt commun européen permanent pour financer la défense et la transition industrielle.",
+      "reference_statu_quo": "Situation actuelle : pas d'emprunt commun européen permanent.",
+      "positions": {
+        "dlf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Souveraineté nationale stricte.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Soutien au projet européen dans le respect de la subsidiarité.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refus du fédéralisme budgétaire européen.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Investissements européens massifs pour le climat et la paix.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refus de mutualiser davantage la dette nationale.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Autonomie industrielle et Europe de la défense.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défense de la souveraineté budgétaire nationale.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Solidarité budgétaire européenne.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Puissance française grâce à une Europe souveraine.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refus de toute dette commune européenne.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Rejet du fédéralisme européen.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Investissement commun et fonds européen de défense.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q10",
+      "categorie_id": "immigration",
+      "type_filtre": "MAROTTE",
+      "enonce": "Instaurer la priorité nationale dans l'accès aux aides sociales non contributives et au logement social.",
+      "reference_statu_quo": "Loi actuelle : accès selon critères de résidence régulière, sans priorité nationale.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Délai de carence de 5 ans et fin des aides non contributives.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Universalisme républicain.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Égalité stricte des droits sociaux.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Solidarité universelle.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Condition de résidence de 5 ans sans préférence nationale généralisée.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Solidarité républicaine.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Égalité des droits par résidence.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refus de la préférence nationale.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Principes républicains d'égalité.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Priorité nationale inscrite dans la loi.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Suppression des aides non contributives aux étrangers.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien du cadre constitutionnel actuel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q11",
+      "categorie_id": "immigration",
+      "type_filtre": "MAROTTE",
+      "enonce": "Instaurer un ministère dédié à la remigration pour organiser le retour des étrangers en situation irrégulière ou délinquants.",
+      "reference_statu_quo": "Loi actuelle : gestion des OQTF par le ministère de l'Intérieur.",
+      "positions": {
+        "dlf": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Double peine et expulsions fermes via l'Intérieur.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Double peine judiciaire uniquement.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Opposition totale.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défense des libertés de migration.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Fermeté sur les OQTF sans ministère de la remigration.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Gestion européenne des frontières.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Opposition totale.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Opposition totale.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Opposition totale.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Expulsions fermes sans reprendre le concept de remigration.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Priorité absolue à la remigration et au renvoi effectif.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Rejet du concept de remigration.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "c1_q12",
+      "categorie_id": "retraites",
+      "type_filtre": "MAROTTE",
+      "enonce": "Maintenir l'âge légal de départ à la retraite à 64 ans (ne pas abroger la réforme de 2023).",
+      "reference_statu_quo": "Loi actuelle : âge légal fixé à 64 ans.",
+      "positions": {
+        "dlf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Maintien à 62 ans et 9 mois.",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Poursuite des réformes structurelles.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Abrogation et retour à 60 ans.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Adopter une autre réforme des retraites.",
+          "source_url": "https://projet.lesecologistes.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Refus de revenir en arrière (propose même 65 ans).",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Maintien de la trajectoire d'équilibre.",
+          "source_url": "https://www.mouvementdemocrate.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Abrogation de la réforme.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Abrogation de la réforme de 2023.",
+          "source_url": "https://www.parti-socialiste.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Remise à plat et abrogation des 64 ans.",
+          "source_url": "https://place-publique.eu/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Abrogation de la réforme des 64 ans.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Maintien puis allongement de la durée de cotisation.",
+          "source_url": "https://www.parti-reconquete.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "POUR",
+          "est_marotte": true,
+          "intention_politique": "Équilibre financier du système par répartition.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "Programme officiel / Socle doctrinal",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    }
+  ]
+}

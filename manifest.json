@@ -1,0 +1,10 @@
+{
+  "name": "Votonmaton — Présidentielle 2027",
+  "short_name": "Votonmaton",
+  "description": "Présidentielle 2027 : comparez vos convictions aux programmes des partis politiques (100 % local, zéro candidat).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#111827",
+  "lang": "fr"
+}
