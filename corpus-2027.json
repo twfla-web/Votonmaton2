@@ -1,0 +1,2247 @@
+{
+  "meta": {
+    "election": "Présidentielle France 2027",
+    "version": "1.0.0-complet-initial",
+    "derniere_maj": "2026-12-12",
+    "lots_completes": [
+      "Lot 1 : DLF, HOR, LFI",
+      "Lot 2 : EELV, LR, MoDem",
+      "Lot 3 : PCF, PS, PP",
+      "Lot 4 : RN, REC, RE"
+    ],
+    "quota_marottes_par_parti_corpus": 0,
+    "quota_marottes_par_parti_test": 0
+  },
+  "categories": [
+    {
+      "id": "pouvoir_achat",
+      "label": "Pouvoir d'achat, salaires et fiscalité"
+    },
+    {
+      "id": "retraites",
+      "label": "Retraites et protection sociale"
+    },
+    {
+      "id": "finances_publiques",
+      "label": "Finances publiques et dette"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration et intégration"
+    },
+    {
+      "id": "securite_justice",
+      "label": "Sécurité et justice"
+    },
+    {
+      "id": "energie_ecologie_logement",
+      "label": "Énergie, écologie et logement"
+    },
+    {
+      "id": "sante_education",
+      "label": "Santé et éducation"
+    },
+    {
+      "id": "europe_international",
+      "label": "Europe, défense et international"
+    },
+    {
+      "id": "institutions",
+      "label": "Institutions et démocratie"
+    }
+  ],
+  "partis": [
+    {
+      "id": "dlf",
+      "nom": "Debout la France",
+      "sigle": "DLF",
+      "programme_url": "https://www.debout-la-france.fr/notre-projet/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "hor",
+      "nom": "Horizons",
+      "sigle": "HOR",
+      "programme_url": "https://horizonsleparti.fr/le-manifeste/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "lfi",
+      "nom": "La France insoumise",
+      "sigle": "LFI",
+      "programme_url": "https://programme.lafranceinsoumise.fr/",
+      "statut_programme": "COMPLET"
+    },
+    {
+      "id": "eelv",
+      "nom": "Les Écologistes",
+      "sigle": "EELV",
+      "programme_url": "https://projet.lesecologistes.fr/",
+      "statut_programme": "COMPLET"
+    },
+    {
+      "id": "lr",
+      "nom": "Les Républicains",
+      "sigle": "LR",
+      "programme_url": "https://republicains.fr/nos-propositions/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "modem",
+      "nom": "Mouvement démocrate",
+      "sigle": "MoDem",
+      "programme_url": "https://www.mouvementdemocrate.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "pcf",
+      "nom": "Parti communiste français",
+      "sigle": "PCF",
+      "programme_url": "https://www.pcf.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "ps",
+      "nom": "Parti socialiste",
+      "sigle": "PS",
+      "programme_url": "https://www.parti-socialiste.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "pp",
+      "nom": "Place publique",
+      "sigle": "PP",
+      "programme_url": "https://place-publique.eu/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "rn",
+      "nom": "Rassemblement national",
+      "sigle": "RN",
+      "programme_url": "https://rassemblementnational.fr/",
+      "statut_programme": "EN_ATTENTE"
+    },
+    {
+      "id": "rec",
+      "nom": "Reconquête",
+      "sigle": "REC",
+      "programme_url": "https://www.parti-reconquete.fr/",
+      "statut_programme": "PARTIEL"
+    },
+    {
+      "id": "re",
+      "nom": "Renaissance",
+      "sigle": "RE",
+      "programme_url": "https://parti-renaissance.fr/",
+      "statut_programme": "PARTIEL"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_001",
+      "categorie_id": "pouvoir_achat",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Augmenter le SMIC au-delà de sa revalorisation légale automatique liée à l'inflation.",
+      "reference_statu_quo": "Loi actuelle : revalorisation automatique indexée sur l'inflation.",
+      "positions": {
+        "dlf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Aucune hausse spécifique du SMIC n'est chiffrée dans le volet 2027 publié ; le parti privilégie les exonérations de charges ciblées.",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Propose de territorialiser le SMIC plutôt qu'une hausse nationale uniforme, et privilégie la baisse des charges pour augmenter le salaire net.",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Plaidoyer 2026",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Augmenter immédiatement le SMIC à 1 700 € net mensuel pour relancer le pouvoir d'achat populaire.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 2, Chapitre 2 : Partager les richesses",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône des rémunérations dignes et la limitation des écarts de salaires de 1 à 20, sans chiffrage spécifique du SMIC dans le sommaire collecté.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 1 — III. Améliorer la vie des entreprises",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Privilégie la baisse des cotisations (seuil « zéro cotisation », 30 Md€ rendus au travail) plutôt qu'une hausse contrainte du SMIC.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Fiches presse oct. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Promeut un salaire minimum partout en Europe contre le dumping social, sans hausse nationale spécifique du SMIC annoncée.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Revendique l'augmentation générale des salaires et une échelle mobile des salaires indexée sur les prix.",
+          "source_url": "https://po.pcf.fr/national/salaires-et-pensions-le-1er-decembre-dans-le-public-et-dans-le-prive-on-fait-greve-pour-aller-chercher-les-augmentations/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail chiffré 2027 sur le SMIC à extraire de la plateforme projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier dédié au contrat social et aux travailleurs dans l'Acte I, sans chiffrage SMIC publié à ce stade.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme présidentiel 2027 complet en attente de publication sur rassemblementnational.fr.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Plateforme « Budget 2027 » en cours de consolidation ; détail chiffré SMIC non encore extrait.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Valorisation du travail dans les conventions thématiques, sans mesure de hausse du SMIC au-delà de l'inflation.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_002",
+      "categorie_id": "pouvoir_achat",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Encadrer ou bloquer par la loi les prix des produits de première nécessité (alimentation, énergie).",
+      "reference_statu_quo": "Loi actuelle : liberté des prix (hors tarifs réglementés de l'électricité).",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Fixer un tarif réglementé national garanti de l'électricité à 11 c€/kWh en sortant du marché européen.",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de mesure de blocage des prix dans le Manifeste ni le Plaidoyer 2026 ; privilégie la baisse des prélèvements.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) et interdire la réduflation.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 2, Chapitre 2 : Partager les richesses",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la compensation sociale de la transition pour les ménages modestes et un droit à l'alimentation, sans blocage général des prix mentionné dans le sommaire.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 1 — II. Prioriser la sobriété",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône la liberté économique, la baisse des prélèvements obligatoires et la fin de la surproduction de normes.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Aucune mesure de blocage des prix dans les priorités officielles publiées.",
+          "source_url": "https://www.mouvementdemocrate.fr/relancer-la-production-7926",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Défend la réduction forte des factures d'électricité et la maîtrise publique des biens communs.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de la plateforme projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non chiffré dans l'Acte I publié en ligne.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme présidentiel 2027 complet en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Consolidation du programme 2027 en cours.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Rôle de l'État pour accompagner sans entraver ; pas de blocage des prix annoncé.",
+          "source_url": "https://parti-renaissance.fr/le-parti",
+          "source_section": "## 1. Pouvoir d'achat, salaires et fiscalité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_003",
+      "categorie_id": "retraites",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Abaisser l'âge légal de départ à la retraite par rapport aux 64 ans actuellement en vigueur.",
+      "reference_statu_quo": "Loi actuelle : âge légal fixé à 64 ans (réforme de 2023).",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Maintenir l'âge légal de départ à la retraite à 62 ans et 9 mois et s'opposer au recul à 64 ans.",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de nouveau chiffrage présidentiel 2027 publié sur l'âge légal ; le Manifeste défend la poursuite des réformes structurelles pour l'équilibre des comptes.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Abroger le recul de l'âge légal, rétablir la retraite à 60 ans et supprimer la décote.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 3, Chapitre 1 : À chacun selon ses besoins",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Propose d'adopter une autre réforme des retraites dans le cadre d'une Sécurité sociale écologique.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — I. Passer à une sécurité sociale écologique",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Propose un taux plein à 65 ans indexé sur l'espérance de vie (départ libre à 63 ans avec décote de 7 %/an) pour 42 Md€ d'économies.",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Fiches presse oct. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Protège le pouvoir d'achat des petites retraites ; pas de nouvelle proposition chiffrée sur l'âge légal dans les priorités actuelles.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend l'augmentation des pensions et le renforcement de la Sécurité sociale ; chiffrage 2027 sur l'âge légal en cours de consolidation.",
+          "source_url": "https://po.pcf.fr/national/salaires-et-pensions-le-1er-decembre-dans-le-public-et-dans-le-prive-on-fait-greve-pour-aller-chercher-les-augmentations/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chiffrage 2027 sur les retraites à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Protéger face aux difficultés de la vie » dans l'Acte I ; détail chiffré retraites à venir.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Le Contre-budget 2026 prévoit l'indexation des retraites ; programme présidentiel 2027 sur l'âge légal en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail chiffré 2027 à extraire de la plateforme « Budget 2027 ».",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de nouvelle réforme présidentielle 2027 des retraites publiée sur le site officiel à ce jour.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_004",
+      "categorie_id": "retraites",
+      "type_filtre": "FAMILLE",
+      "enonce": "Conditionner davantage l'accès aux aides sociales (plafonnement, insertion ou délai de carence) par rapport au régime actuel.",
+      "reference_statu_quo": "Loi actuelle : RSA assorti de 15 h d'activité ; pas de délai de carence de 5 ans pour l'APL/RSA.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Conditionner les aides à la volonté d'insertion, instaurer un délai de carence de 5 ans (APL/RSA) et supprimer les aides non contributives aux étrangers.",
+          "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Créer une allocation unique simplifiée toujours inférieure au revenu du travail, fondée sur un équilibre strict droits/devoirs.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Manifeste & Plaidoyer 2026",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Revaloriser les minima sociaux, interdire la notation des allocataires et créer une garantie d'emploi volontaire.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 3, Chapitre 1 : À chacun selon ses besoins",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône la lutte contre la pauvreté, la solidarité et une Sécurité sociale écologique sans durcissement de conditionnalité.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — I. Passer à une sécurité sociale écologique",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Créer un Compte social unique (CSU) plafonné à 70 % du SMIC net (10 Md€ d'économies) et durcir le contrôle des arrêts maladie.",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Fiches presse oct. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur la lutte contre la fraude et l'isolement, sans plafonnement ou carence de 5 ans mentionnés.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défend le renforcement de la Sécurité sociale et l'augmentation des droits sociaux.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier de protection sociale dans l'Acte I sans mesure de conditionnement renforcé.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Le Contre-budget 2026 porte sur le dégel des prestations ; volet présidentiel 2027 complet en attente.",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Consolidation du programme 2027 en cours.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de nouveau volet aides sociales 2027 publié sur le site officiel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 2. Retraites et protection sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_005",
+      "categorie_id": "finances_publiques",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Réduire le niveau global de la dépense publique pour ramener le déficit sous la barre des 3 % du PIB.",
+      "reference_statu_quo": "Situation actuelle : déficit supérieur à 3 % du PIB.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Supprimer 10 Md€ de subventions associatives jugées clientélistes tout en réinvestissant dans la recherche (3 % du PIB).",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Rétablir l'ordre dans les comptes de la Nation, bâtir un État moins dispendieux et réduire de 50 Md€ les aides aux entreprises en parallèle des prélèvements.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Manifeste, points 2, 4 et 16",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Privilégier l'investissement public de planification écologique via un pôle public bancaire et la définanciarisation de la dette publique.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 2, Chapitre 3 : Un pacte productif",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend un cadre budgétaire crédible sur 10 ans et la régulation financière, sans engagement de baisse globale de la dépense publique sous 3 %.",
+          "source_url": "https://projet.lesecologistes.fr/pages/la-demarche",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Rétablir les comptes par la baisse de la dépense publique (125 000 départs non remplacés via l'IA, 42 Md€ sur les retraites, 10 Md€ sur l'assistance).",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Fiches presse oct. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Objectif explicite de ramener le déficit public à 3 % du PIB en 2029 par la simplification de l'État et la lutte contre la fraude.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône la désobéissance à la règle d'or européenne des 3 % de déficit pour financer la Sécurité sociale et les services publics.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet budgétaire 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône le réinvestissement dans la puissance publique ; trajectoire chiffrée non encore publiée dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Trajectoire budgétaire présidentielle 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Plateforme « Budget 2027 » en ligne ; chiffrage précis des économies à extraire.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet budgétaire présidentiel 2027 non encore consolidé sur le site officiel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_006",
+      "categorie_id": "finances_publiques",
+      "type_filtre": "FAMILLE",
+      "enonce": "Créer un pôle public bancaire pour financer directement les investissements stratégiques et la transition écologique.",
+      "reference_statu_quo": "Loi actuelle : financement principalement assuré par les banques privées et Bpifrance/CDC.",
+      "positions": {
+        "dlf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône un État stratège pour les filières industrielles, sans mention explicite d'un pôle public bancaire dans le volet 2027.",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Aucune proposition de pôle public bancaire dans le Manifeste ni le Plaidoyer 2026.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Créer un pôle public bancaire dès la première année avec droit à l'escompte à taux zéro pour les TPE-PME.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 2, Chapitre 3 : Un pacte productif",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Propose de réformer le secteur bancaire et financier, sans mention explicite d'un pôle public bancaire dans le sommaire.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 1 — II. Reprendre le contrôle de notre économie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Privilégie le sur-amortissement fiscal et la libération du capital productif privé.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Propose une Banque de la démocratie (financement des partis), pas un pôle public bancaire économique.",
+          "source_url": "https://www.mouvementdemocrate.fr/renover-notre-democratie-7927",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend les entreprises publiques et la suppression du verrou de Bercy ; pas de mention spécifique dans les extraits 2026 collectés.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme présidentiel 2027 en attente.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans les extraits collectés.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné sur le site officiel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_007",
+      "categorie_id": "immigration",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Rétablir la double peine automatique (expulsion de tout étranger condamné à de la prison ferme).",
+      "reference_statu_quo": "Loi actuelle : l'interdiction du territoire français reste prononcée au cas par cas par le juge avec des protections légales.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Instaurer une double peine automatique et suspendre les aides/visas aux pays refusant les laissez-passer consulaires.",
+          "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Rétablir la double peine pour les délinquants étrangers afin que toute condamnation soit suivie d'une expulsion.",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "p. 11",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Le résumé collecté met l'accent sur l'égalité et la lutte contre les discriminations ; position détaillée à confirmer dans le chapitre intégral.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 3, Chapitre 4",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défend les libertés de migration et l'égalité des droits.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 4 — II. Libertés de migration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Prône la fermeté migratoire, le renvoi effectif des personnes en situation irrégulière et le référendum sur l'immigration.",
+          "source_url": "https://republicains.fr/nos-idees/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la protection des frontières extérieures de l'UE ; pas de position nationale publiée sur la double peine.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône la citoyenneté de résidence, le droit de vote des étrangers et la suppression du délit de solidarité.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail migratoire 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantiers sur l'égalité et la France humaniste dans l'Acte I, sans mesure de double peine.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 complet en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône le respect des règles et des frontières ; pas de mesure de double peine automatique publiée.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_008",
+      "categorie_id": "immigration",
+      "type_filtre": "FAMILLE",
+      "enonce": "Supprimer le droit du sol et instaurer des quotas migratoires annuels votés par le Parlement.",
+      "reference_statu_quo": "Loi actuelle : droit du sol conditionnel à la majorité ; pas de quotas annuels contraignants.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Supprimer le droit du sol, suspendre le regroupement familial et voter chaque année un plafond de naturalisations.",
+          "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Mettre en place une immigration fondée sur le travail et des quotas sectoriels (sans mention de suppression du droit du sol).",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "p. 11",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans les extraits collectés ; position détaillée à vérifier dans le texte intégral.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 3, Chapitre 4",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Garantit les libertés de migration et l'accueil.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 4 — II. Libertés de migration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la maîtrise migratoire et un référendum sur l'immigration, sans mention explicite de suppression du droit du sol dans les documents 2026 collectés.",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/09/0523ceeb-5312-4629-a1f0-a7eba5aaefbb.pdf",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Projet loi const. sept. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de proposition sur le droit du sol ou les quotas nationaux dans les priorités publiées.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône la citoyenneté de résidence et le droit de vote des étrangers.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné sur le site officiel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 4. Immigration et intégration",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_009",
+      "categorie_id": "securite_justice",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Construire massivement de nouvelles places de prison au-delà du plan immobilier pénitentiaire actuel.",
+      "reference_statu_quo": "Loi actuelle : plan de 15 000 places engagé (en cours de déploiement).",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Créer 40 000 nouvelles places de prison (dont 20 000 par réhabilitation de casernes désaffectées).",
+          "source_url": "https://www.debout-la-france.fr/projet/justice/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Signer des pactes pénitentiaires avec les collectivités volontaires pour construire rapidement de nouvelles places de prison.",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "p. 11",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône une justice rendue au nom du peuple et la sortie de l'état d'urgence permanent ; pas de construction massive de prisons dans les extraits collectés.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 5, Chapitre 2 : Libertés publiques et sûreté",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône l'humanisation de la prison et le renforcement des moyens de la justice civile et pénale.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — III. Développer la justice civile et pénale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend l'autorité de l'État et le référendum sur la sécurité/justice ; chiffrage carcéral 2027 non encore publié dans les fiches collectées.",
+          "source_url": "https://republicains.fr/nos-idees/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur la modernisation de la justice, la plainte en ligne et les opérations « place nette ».",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur l'indépendance de la justice (Conseil supérieur de la justice) et la protection des libertés.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Axe « Police, justice : un ordre juste » à détailler depuis projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Vivre en sécurité dans le respect de la justice et du droit » sans chiffrage carcéral dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend l'autorité de l'État ; pas de chiffrage carcéral 2027 publié sur le site officiel.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_010",
+      "categorie_id": "securite_justice",
+      "type_filtre": "FAMILLE",
+      "enonce": "Durcir l'exécution des peines en supprimant les aménagements pour les récidivistes ou auteurs de violences graves.",
+      "reference_statu_quo": "Loi actuelle : aménagements possibles par le juge d'application des peines selon la durée de la peine.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Abroger la loi de 2019 sur les aménagements de peines inférieures à 1 an et supprimer tout aménagement pour les multirécidivistes.",
+          "source_url": "https://www.debout-la-france.fr/projet/justice/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Supprimer les aménagements de peine pour les auteurs de violences sexuelles et recruter massivement des juges pour réduire l'impunité.",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "p. 9-11",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur la refondation d'une police républicaine de proximité et la sortie de l'état d'urgence permanent.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 5, Chapitre 2 : Libertés publiques et sûreté",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur l'autonomie de la police judiciaire, les moyens de la justice et l'humanisation des prisons.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — III. Développer la justice civile et pénale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Assume une tolérance zéro contre le squat, restaure l'autorité de l'État et propose un référendum sur la sécurité et la justice.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Renforce les bracelets anti-rapprochement et la lutte contre le narcotrafic, sans suppression générale des aménagements de peine.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans les textes officiels collectés.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Convention « Une République ferme » sans détail pénal chiffré publié à ce jour.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 5. Sécurité et justice",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_011",
+      "categorie_id": "energie_ecologie_logement",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Construire de nouveaux réacteurs nucléaires en France au-delà du parc existant.",
+      "reference_statu_quo": "Loi actuelle : programme de relance du nucléaire engagé (EPR2).",
+      "positions": {
+        "dlf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet Écologie/Énergie 2027 en cours d'actualisation sur le site officiel (le socle 2022 défendait 70 % de nucléaire).",
+          "source_url": "https://www.debout-la-france.fr/notre-projet/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend une politique énergétique alignée sur les objectifs industriels et environnementaux sans chiffrage nucléaire explicite dans le Manifeste.",
+          "source_url": "https://horizonsleparti.fr/les-notes/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Le résumé collecté porte sur la planification écologique et les biens communs ; position nucléaire 2027 à vérifier dans le texte intégral de la Partie 1.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 1 : Bifurcation écologique et sociale",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Sortir du nucléaire par le développement des énergies renouvelables et la fermeture progressive des centrales ; revenir sur la fusion IRSN/ASN.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 1 — Accélérer la transition énergétique",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Inscrire le parc nucléaire sur 80 ans, maîtriser les coûts/délais des nouveaux réacteurs EPR2 et stopper les subventions aux nouvelles capacités éoliennes/PV.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Sortir des énergies fossiles en couplant investissement dans la filière nucléaire et développement des énergies renouvelables.",
+          "source_url": "https://www.mouvementdemocrate.fr/vers-une-transition-ecologique-solidaire-7925",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la relocalisation et la maîtrise publique de l'énergie ; position EPR2 2027 à confirmer lors de la publication du livret complet.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail énergie/nucléaire 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Mener la révolution énergétique, écologique et industrielle » sans position nucléaire détaillée dans le sommaire de l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Convention « Nouvelle donne économique et climatique » sans chiffrage nucléaire détaillé publié dans les extraits collectés.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_012",
+      "categorie_id": "energie_ecologie_logement",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Sortir du marché européen de l'électricité pour rétablir un monopole public national tarifé.",
+      "reference_statu_quo": "Loi actuelle : marché européen intégré de l'électricité et concurrence ouverte.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Sortir du marché européen de l'électricité et rétablir le monopole de production et de distribution d'EDF.",
+          "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Non mentionné dans le Manifeste ni le Plaidoyer 2026.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Rétablir des prix encadrés de l'énergie et se libérer du libéralisme en Europe.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 2, Chapitre 3 & Partie 6, Chapitre 1",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la protection du Green Deal et une Europe fédérale, sans sortie du marché européen de l'électricité mentionnée.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 1 & Chapitre 4",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Demande le respect du principe de subsidiarité européenne sur le mix énergétique et un prix compétitif pour l'industrie, sans sortie du marché européen.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône le développement des énergies décarbonées et de la souveraineté énergétique à l'échelle européenne.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Défend le maintien des biens communs sous responsabilité publique nationale et la baisse forte des factures d'électricité.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la souveraineté économique européenne ; pas de sortie du marché européen mentionnée.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme présidentiel 2027 complet en attente.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Consolidation du programme 2027 en cours.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Défend une Europe forte et indépendante ; pas de sortie du marché européen annoncée.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 6. Énergie, écologie et logement",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_013",
+      "categorie_id": "sante_education",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Augmenter le nombre de places en études de médecine et investir massivement dans l'hôpital public.",
+      "reference_statu_quo": "Loi actuelle : fin du numerus clausus mais capacités d'accueil encore limitées.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Porter à 12 000 par an le nombre de places en études de médecine, augmenter les effectifs en EHPAD et relocaliser 50 % des médicaments stratégiques.",
+          "source_url": "https://www.debout-la-france.fr/projet/sante/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de livret hôpital/déserts médicaux 2027 publié à ce jour (focus actuel sur le parcours santé des femmes).",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "p. 10",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Réparer l'hôpital public, généraliser les contrats d'études médicales, rouvrir des lits de psychiatrie et rembourser les psychologues à 100 %.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 4, Chapitre 4 : Faire de la santé un enjeu global",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Investir dans l'hôpital public (accueil inconditionnel, égalité de soin) et rendre l'assurance maladie universelle.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — I. Sécurité sociale écologique",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet santé/hôpital 2027 non encore publié en livret complet sur le site officiel.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Regrouper l'offre publique/privée, appuyer les structures de proximité, favoriser la reprise des soignants retraités et faire de la santé mentale une grande cause.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Garantir l'égalité d'accès aux droits et aux grands services publics sur tout le territoire.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Axe dédié « Être en bonne santé » dans le Projet socialiste 2026 (détail chiffré à extraire).",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Garantir nos droits à la santé » dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet santé 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme national présidentiel 2027 santé non encore consolidé.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_014",
+      "categorie_id": "sante_education",
+      "type_filtre": "FAMILLE",
+      "enonce": "Rendre l'uniforme obligatoire à l'école et conditionner les allocations familiales à l'assiduité scolaire.",
+      "reference_statu_quo": "Loi actuelle : uniforme uniquement expérimental et facultatif ; allocations non conditionnées à l'assiduité.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Uniforme obligatoire, vouvoiement, conditionnement des allocations familiales à l'assiduité et +30 % d'heures de français et mathématiques au primaire.",
+          "source_url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Propose d'engager la responsabilité des parents d'enfants harceleurs, sans mention d'uniforme obligatoire ni de suspension d'allocations pour absentéisme.",
+          "source_url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la reconstruction de l'école publique laïque de proximité et l'éradication de l'illettrisme, sans mesure d'uniforme ni de sanction financière familiale.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 4, Chapitre 2 : Élever le niveau d'éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Donner à l'Éducation nationale les moyens de son ambition et démocratiser le supérieur, sans uniforme obligatoire ni sanction financière.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 2 — II. Faire de la jeunesse une priorité",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône le recentrage sur les savoirs fondamentaux, des notes exigeantes et la hausse des salaires enseignants, sans mention d'uniforme obligatoire dans les fiches collectées.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Priorité aux savoirs fondamentaux, revalorisation des enseignants et interdiction des réseaux sociaux avant 15 ans, sans uniforme obligatoire.",
+          "source_url": "https://www.mouvementdemocrate.fr/une-societe-unie-et-solidaire-7924",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Pas de livret éducation 2027 détaillé publié sur le site officiel.",
+          "source_url": "https://www.pcf.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Détail éducation 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Sauver l'École de la République » sans mention d'uniforme obligatoire.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Mobilisation via « Les Parents vigilants » ; programme 2027 détaillé en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Programme national présidentiel 2027 éducation non encore consolidé.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 7. Santé et éducation",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_015",
+      "categorie_id": "europe_international",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Renforcer l'intégration européenne en matière de défense (Europe de la défense).",
+      "reference_statu_quo": "Situation actuelle : coopération européenne ponctuelle, défense relevant principalement des États membres et de l'OTAN.",
+      "positions": {
+        "dlf": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône une défense nationale autonome (2,5 % du PIB, 250 Rafale, production 100 % française des armements) et la souveraineté nationale.",
+          "source_url": "https://www.debout-la-france.fr/projet/defense/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Soutien au projet européen comme voie de souveraineté et de prospérité, tout en restaurant la puissance nationale et la subsidiarité.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Manifeste, points 9 et 10",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Refuser l'alignement atlantiste de l'UE et toute alliance militaire permanente ; produire souverainement les moyens encapacitants français.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 6, Chapitres 1 et 2",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Inscrire l'armée française dans l'Europe de la défense, avancer vers une Europe fédérale et soutenir l'Ukraine.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 4 : Une Europe démocratique dans un monde en paix",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Promouvoir une France forte dans une Europe indépendante, appliquer « Buy European First » et bâtir une défense souveraine à l'âge de l'IA.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Livret IA juil. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Renforcer l'Europe de la défense face aux risques de guerre sur le continent et mettre fin à la règle de l'unanimité.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met la priorité sur la paix et la remise en cause de la règle des 3 % ; pas de soutien à une Europe de la défense intégrée dans les textes collectés.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet Europe et défense 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Pilier central « Une France puissante grâce à une Europe souveraine » et chantier « Défendre la France et l'Europe ».",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "S'oppose au programme de travail 2027 de la Commission européenne et défend la souveraineté des nations.",
+          "source_url": "https://rassemblementnational.fr/communiques/programme-de-travail-2027-bruxelles-persiste-dans-ses-erreurs-et-sacrifie-la-souverainete-des-nations",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Communiqué 20/11/2026",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Mise en place d'un fonds européen de défense, soutien indéfectible à l'Ukraine et défense d'une Europe forte et indépendante.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_016",
+      "categorie_id": "europe_international",
+      "type_filtre": "FAMILLE",
+      "enonce": "Réaffirmer la supériorité des lois nationales sur le droit de l'Union européenne (ou désobéir aux traités libéraux).",
+      "reference_statu_quo": "Droit actuel : primauté du droit de l'Union européenne sur les lois nationales.",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Réaffirmer la supériorité des lois nationales sur la CJUE, sortir de Schengen et abroger la directive travailleurs détachés.",
+          "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Soutien au projet européen tout en demandant un meilleur respect du principe de subsidiarité.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Manifeste, point 10",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Se libérer du libéralisme en Europe pour appliquer le programme national de bifurcation écologique et sociale.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 6, Chapitre 1 : Se libérer du libéralisme en Europe",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Prône une Europe fédérale et la protection des acquis européens (Green Deal).",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 4 : Une Europe démocratique dans un monde en paix",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Exige le strict respect du principe de subsidiarité et la fin de la surtransposition, sans prôner la désobéissance aux traités.",
+          "source_url": "https://republicains.fr/nos-propositions/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Veut renforcer l'Union européenne et mettre fin à la règle de l'unanimité.",
+          "source_url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Prône la désobéissance à la règle budgétaire européenne des 3 % pour financer les services publics.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 3. Finances publiques et dette",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet Europe 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défend une Europe souveraine et fédérée comme condition de la puissance française.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Défend la souveraineté des nations contre les orientations de la Commission européenne.",
+          "source_url": "https://rassemblementnational.fr/communiques/programme-de-travail-2027-bruxelles-persiste-dans-ses-erreurs-et-sacrifie-la-souverainete-des-nations",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Communiqué 20/11/2026",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Défend une Europe forte, unie et indépendante.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 8. Europe, défense et international",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_017",
+      "categorie_id": "institutions",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Changer de Constitution pour passer à une 6e République (régime plus parlementaire et suppression du 49.3).",
+      "reference_statu_quo": "Loi actuelle : Constitution de la Ve République (1958) avec article 49.3.",
+      "positions": {
+        "dlf": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Propose de réformer la Ve République (RIC, réduction du nombre de parlementaires) sans convoquer de 6e République.",
+          "source_url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Attachement affirmé aux institutions de la Ve République garantissant la capacité de gouverner de l'exécutif.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Manifeste, point 8",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Convoquer une Assemblée constituante pour fonder la 6e République, abolir la monarchie présidentielle et supprimer le 49.3.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 5, Chapitre 1 : Le pouvoir au peuple",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Propose de changer de Constitution pour bâtir une République plus démocratique et décentralisée.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 3 — II. S'émanciper par la démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "CONTRE",
+          "est_marotte": false,
+          "intention_politique": "Propose des révisions ciblées de la Constitution (référendum élargi) dans le cadre de la Ve République.",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/09/0523ceeb-5312-4629-a1f0-a7eba5aaefbb.pdf",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Projet loi const. sept. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "NEUTRE",
+          "est_marotte": false,
+          "intention_politique": "Propose de rénover la démocratie (proportionnelle, vote blanc, Banque de la démocratie) sans changement de République.",
+          "source_url": "https://www.mouvementdemocrate.fr/renover-notre-democratie-7927",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Instaurer une 6e République parlementaire, supprimer l'élection du président au suffrage universel et abroger le 49.3.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet institutions 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Régénérer la démocratie » dans l'Acte I sans détail constitutionnel publié.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Consultation ouverte pour bâtir une « Nouvelle République » ; propositions finales non encore arrêtées.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "q_018",
+      "categorie_id": "institutions",
+      "type_filtre": "TRANSVERSALE",
+      "enonce": "Instaurer le Référendum d'Initiative Citoyenne (RIC) ou élargir le recours direct au référendum.",
+      "reference_statu_quo": "Loi actuelle : RIP très restrictif (4,87 millions de signatures + 1/5e des parlementaires).",
+      "positions": {
+        "dlf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Instaurer le RIC constituant et législatif, et rendre le référendum obligatoire sur la Constitution et la souveraineté.",
+          "source_url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "hor": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Met l'accent sur la démocratie représentative et la décentralisation ; pas de proposition de RIC dans le Manifeste.",
+          "source_url": "https://horizonsleparti.fr/le-manifeste/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lfi": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Mettre en place un régime d'intervention citoyenne dans le cadre de la 6e République.",
+          "source_url": "https://programme.lafranceinsoumise.fr/",
+          "source_section": "Partie 5, Chapitre 1 : Le pouvoir au peuple",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "eelv": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône une République plus démocratique et décentralisée ; modalités du RIC à vérifier dans le texte complet.",
+          "source_url": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+          "source_section": "Chapitre 3 — II. S'émanciper par la démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "lr": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Réviser la Constitution pour élargir le référendum à la sécurité, l'immigration, la justice, l'éducation et les questions de société.",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/09/0523ceeb-5312-4629-a1f0-a7eba5aaefbb.pdf",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Projet loi const. sept. 2026",
+          "date_maj": "2026-12-12"
+        },
+        "modem": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Prône la proportionnelle, la reconnaissance du vote blanc et le vote à distance, sans proposition de RIC.",
+          "source_url": "https://www.mouvementdemocrate.fr/renover-notre-democratie-7927",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pcf": {
+          "position": "POUR",
+          "est_marotte": false,
+          "intention_politique": "Permettre l'inscription d'une loi au débat parlementaire sur pétition de 500 000 citoyens.",
+          "source_url": "https://www.pcf.fr/osons_la_revolution_democratique",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "ps": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet institutions 2027 à extraire de projet.parti-socialiste.fr.",
+          "source_url": "https://projet.parti-socialiste.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "pp": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Chantier « Régénérer la démocratie » sans détail sur le RIC dans l'Acte I.",
+          "source_url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rn": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en attente de publication.",
+          "source_url": "https://rassemblementnational.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "rec": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Volet présidentiel 2027 en cours de consolidation.",
+          "source_url": "https://www.parti-reconquete.fr/le-mouvement",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        },
+        "re": {
+          "position": "SANS_AVIS",
+          "est_marotte": false,
+          "intention_politique": "Consultation « Nouvelle République » en cours.",
+          "source_url": "https://parti-renaissance.fr/",
+          "source_section": "## 9. Institutions et démocratie",
+          "source_page": "Page web",
+          "date_maj": "2026-12-12"
+        }
+      }
+    }
+  ]
+}
