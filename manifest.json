@@ -1,0 +1,10 @@
+{
+  "name": "Votonmaton 2027",
+  "short_name": "Votonmaton",
+  "description": "Boussole électorale 100 % locale pour la présidentielle 2027 (zéro candidat, zéro sondage).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#111827",
+  "lang": "fr"
+}
